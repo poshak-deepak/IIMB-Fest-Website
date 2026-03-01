@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register for IIMB Fest 2026</title>
+</head>
+
+<body>
+    <header>
+        <img src="https://www.iimb.ac.in/sites/default/files/inline-images/IIMB-Logo.png" alt="IIMB Logo"
+            height="40px" />
+        <h1>Welcome to IIMB Fest 2026!</h1>
+        <p>Join us for an unforgettable experience filled with fun, learning, and celebration. IIMB Fest 2026 is the
+            ultimate event of the year, <br />
+            bringing together students, faculty, and industry professionals for a week of exciting activities,
+            workshops, and performances.
+        </p>
+        <p>From thrilling competitions to insightful panel discussions, there's something for everyone at IIMB Fest
+            2026. <br />
+            Don't miss out on the chance to connect with like-minded individuals, showcase your talents, and create
+            lasting memories. <br />
+            Mark your calendars and get ready to be part of the most anticipated event of the year!
+        </p>
+        <nav>
+            <a href="./index.html">Click here to go back to Home Page</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+
+            <h2>Register for the fest</h2>
+            <form action="/register">
+                <label for="name">Enter your name:</label>
+                <input type="text" name="name" placeholder="Enter your name" required minlength="2" maxlength="12"
+                    id="name">
+                <br /><br />
+                <label for="email">Enter your email:</label>
+                <input type="email" name="email" placeholder="Enter your email" required id="email">
+                <br /><br />
+                <label for="t_shirt_size">Select T-Shirt Size:</label>
+                <select name="t_shirt_size" id="t_shirt_size" required>
+                    <option value="">Select</option>
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="xlarge">X-Large</option>
+                </select>
+                <br /><br />
+                <label for="1" id="checkbox1">Do you agree to all the conditions?</label>
+                <input type="checkbox" name="checkbox1" id="1" required>
+                <br /><br />
+
+                <input type="radio" name="attendee type" id="alumni_yes" value="alumni" required>
+                <label for="alumni_yes">I am an IIMB Alumni</label>
+                <input type="radio" name="attendee type" id="student_yes" value="student" required>
+                <label for="student_yes">I am a student</label>
+                <br /><br />
+
+                <button type="submit">Register </button>
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
