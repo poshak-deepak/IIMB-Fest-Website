@@ -1,76 +1,237 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IIMB Fest 2026</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Poshak | Economics Student & Entrepreneur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <header>
-        <img src="https://www.iimb.ac.in/sites/default/files/inline-images/IIMB-Logo.png" alt="IIMB Logo"
-            height="40px" />
-        <h1>Welcome to IIMB Fest 2026!</h1>
-        <p>Join us for an unforgettable experience filled with fun, learning, and celebration. IIMB Fest 2026 is the
-            ultimate event of the year, <br />
-            bringing together students, faculty, and industry professionals for a week of exciting activities,
-            workshops, and performances.
-        </p>
-        <p>From thrilling competitions to insightful panel discussions, there's something for everyone at IIMB Fest
-            2026. <br />
-            Don't miss out on the chance to connect with like-minded individuals, showcase your talents, and create
-            lasting memories. <br />
-            Mark your calendars and get ready to be part of the most anticipated event of the year!
-        </p>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Deepak Poshak</div>
+            <div class="nav-links">
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link nav-link-cta">Contact</a>
+            </div>
+        </div>
+    </nav>
 
-        <nav>
-            <a href="./events.html">Click here to see Events</a>
-            <br/><br/>
-            <a href="./register.html">Click here to Register</a>
-        </nav>
-    </header>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-label">Welcome to my portfolio</div>
+            <h1 class="hero-title">Deepak Poshak</h1>
+            <p class="hero-tagline">Economics Student | Entrepreneur</p>
+            <p class="hero-subtitle">BA Economics @ Azim Premji University | BBA DBE @ IIM Bangalore</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                <a href="#projects" class="btn btn-secondary">View Projects</a>
+            </div>
+        </div>
+    </section>
 
-    <main>
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <p class="section-description">Academic journey and achievements</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🎓</div>
+                    <h3 class="card-title">BA Economics</h3>
+                    <p class="card-institution">Azim Premji University</p>
+                    <p class="card-duration">2025 – 2029</p>
+                    <p class="card-description">Pursuing undergraduate degree in Economics with focus on development economics and policy analysis.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📚</div>
+                    <h3 class="card-title">BBA DBE</h3>
+                    <p class="card-institution">IIM Bangalore</p>
+                    <p class="card-duration">2025 – Present</p>
+                    <p class="card-description">Digital Business & E-Commerce program focusing on modern business strategies and digital transformation.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📖</div>
+                    <h3 class="card-title">Class 12</h3>
+                    <p class="card-institution">CBSE Board</p>
+                    <p class="card-score">95.2%</p>
+                    <p class="card-description">Excelled in humanities stream with outstanding performance in Economics, Geography, and History.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">✏️</div>
+                    <h3 class="card-title">Class 10</h3>
+                    <p class="card-institution">CBSE Board</p>
+                    <p class="card-score">94.2%</p>
+                    <p class="card-description">Strong foundation across all subjects with consistent academic excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <section>
-            <h2>Instructions:</h2>
-            <ul>
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Project</h2>
+                <p class="section-description">Entrepreneurial ventures and business initiatives</p>
+            </div>
+            <div class="project-showcase">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">MyNalanda.shop</h3>
+                        <span class="project-badge">Hyperlocal Delivery Startup</span>
+                    </div>
+                    <p class="project-description">
+                        Founded and launched a hyperlocal delivery platform serving university students and local communities. 
+                        Successfully managed end-to-end operations including vendor partnerships, logistics, and customer service.
+                    </p>
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">₹10,584</div>
+                            <div class="stat-label">Revenue (6 days)</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">122</div>
+                            <div class="stat-label">Orders Fulfilled</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">~28%</div>
+                            <div class="stat-label">Profit Margin</div>
+                        </div>
+                    </div>
+                    <div class="project-highlights">
+                        <div class="highlight-tag">Operations Management</div>
+                        <div class="highlight-tag">Vendor Relations</div>
+                        <div class="highlight-tag">Customer Acquisition</div>
+                        <div class="highlight-tag">Logistics Optimization</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                <li>Only one guest is alllowed<br />
-                    <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY291NG9wbmcxZHBhZjBodzMxNXZnb283dHU2dGJmemY5N212N3hkbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QAB3dfWbviuR0iIC1T/giphy.webp"
-                        alt="DJ Night GIF" height="100px" />
-                </li>
-                <li>No entry after 6PM</li>
-                <li>Wear good clothes for DJ night</li>
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <p class="section-description">Technical and professional competencies</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">💼</div>
+                    <h4 class="skill-name">Entrepreneurship</h4>
+                    <p class="skill-description">Business development, startup operations, and strategic planning</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h4 class="skill-name">Excel Mastery</h4>
+                    <p class="skill-description">Pivot Tables, VLOOKUP, data analysis, and financial modeling</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h4 class="skill-name">Operations & Logistics</h4>
+                    <p class="skill-description">Supply chain management, process optimization, and coordination</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🤖</div>
+                    <h4 class="skill-name">AI Tools</h4>
+                    <p class="skill-description">Leveraging modern AI technologies for productivity and problem-solving</p>
+                </div>
+            </div>
 
-            </ul>
+            <!-- Certifications -->
+            <div class="certifications">
+                <h3 class="certifications-title">Certifications</h3>
+                <div class="cert-list">
+                    <div class="cert-item">
+                        <div class="cert-bullet"></div>
+                        <span class="cert-name">Data Analysis with Excel</span>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-bullet"></div>
+                        <span class="cert-name">Design Thinking</span>
+                    </div>
+                </div>
+            </div>
 
-        </section>
+            <!-- Interests -->
+            <div class="interests">
+                <h3 class="interests-title">Interests</h3>
+                <div class="interests-tags">
+                    <span class="interest-tag">🏓 Table Tennis</span>
+                    <span class="interest-tag">📚 Business Reading</span>
+                    <span class="interest-tag">💡 Self-help Books</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <section>
+    <!-- Achievements Section -->
+    <section class="section section-alt" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Achievements</h2>
+                <p class="section-description">Academic excellence and recognition</p>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <h4 class="achievement-title">School Topper</h4>
+                    <p class="achievement-description">Rank 1 in Class 12 with exceptional performance across all subjects</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">💯</div>
+                    <h4 class="achievement-title">Perfect Score</h4>
+                    <p class="achievement-description">100/100 in Geography, demonstrating mastery of subject</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">⭐</div>
+                    <h4 class="achievement-title">Outstanding Performance</h4>
+                    <p class="achievement-description">98/100 in both Economics and History</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <h2><a href="https://maps.app.goo.gl/YDyBk2Pz4My9VF2c6">How to reach IIMB:</h2></a>
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="contact-title">Let's Connect</h2>
+                <p class="contact-description">Feel free to reach out for collaborations, opportunities, or just a chat!</p>
+                <div class="contact-links">
+                    <a href="mailto:poshakdeepak.in@gmail.com" class="contact-link">
+                        <span class="contact-icon">✉️</span>
+                        <span class="contact-text">poshakdeepak.in@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/deepakposhak" target="_blank" class="contact-link">
+                        <span class="contact-icon">💼</span>
+                        <span class="contact-text">linkedin.com/in/deepakposhak</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <ol>
-
-                <li>
-                    Arrive at majestic metro
-                    <ul>
-                        <li>Be careful of Pickpocketers</li>
-                        <li>Metro closes at 10PM</li>
-                </li>
-                <li>Take metro to JP Nagar</li>
-                <li>Rent a cab and go towards Vega City Mall</li>
-                <li>Take the right at Vega City and you will find IIMB 1KM ahead</li>
-            </ol>
-
-        </section>
-
-        <hr />
-
-    </main>
-
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2026 Deepak Poshak. Built with HTML & CSS.</p>
+                <p class="footer-subtext">Designed for excellence, crafted with care.</p>
+            </div>
+        </div>
+    </footer>
 </body>
-
 </html>
